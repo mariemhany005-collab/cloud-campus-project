@@ -11,3 +11,19 @@ University students sometimes face difficulties finding and accessing course mat
 - University students.
 - University instructors.
 - Teaching assistants.
+
+
+## Proposed Idea
+
+Cloud Campus is a shared online space where students can:
+
+- Access course materials and lecture notes.
+- Share PDF files and study resources.
+- Organize materials by course.
+- Access learning resources from different devices.
+
+## Project Benefits
+
+- Easy access to course materials.
+- Better organization of study resources.
+- Improved collaboration between students.
